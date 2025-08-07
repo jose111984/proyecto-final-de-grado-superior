@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancelar Registro</title>
+    <link rel="stylesheet" href="./css/cancelar_registro.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Cancelar Registro</h1>
+        <form action="php/cancelar_registro.php" method="POST">
+            <div class="form-group">
+                <label for="correo_cancelar">Correo:</label>
+                <input type="email" id="correo_cancelar" name="correo_cancelar" required>
+            </div>
+            <div class="form-group">
+                <label for="contrasena_cancelar">Contraseña:</label>
+                <input type="password" id="contrasena_cancelar" name="contrasena_cancelar" required>
+            </div>
+            <button type="submit" class="cancel-btn">Cancelar Registro</button>
+        </form>
+        <hr>
+        <h2>¿No quieres cancelar? <a href="index.html">Volver al inicio</a></h2>
+    </div>
+</body>
+</html>

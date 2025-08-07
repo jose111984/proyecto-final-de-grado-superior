@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Cita de Peluquería</title>
+    <link rel="stylesheet" href="./css/citaPeluqueria.css">
+</head>
+<body>
+
+  <div class="logo">
+    <a href="index.html"><img src="img/HotelLuna.jpg" alt=""></a>  
+  </div>
+
+    <div class="container">
+        <div class="form-content">
+            <h1>Reserva de Cita de Peluquería</h1>
+            <form id="reservaForm" action="./php/citaPeluqueria.php" method="POST">
+                <div class="form-group">
+                    <label for="nombre">Nombre de la mascota:</label>
+                    <input type="text" id="nombre" name="nombreAnimal" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha de la cita:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="hora">Hora de la cita:</label>
+                    <select id="hora" name="hora" required>
+                        <option value="08:00">08:00</option>
+                        <option value="08:30">08:30</option>
+                        <option value="09:00">09:00</option>
+                        <option value="09:30">09:30</option>
+                        <option value="10:00">10:00</option>
+                        <option value="10:30">10:30</option>
+                        <option value="11:00">11:00</option>
+                        <option value="11:30">11:30</option>
+                        <option value="12:00">12:00</option>
+                        <option value="12:30">12:30</option>
+                        <option value="13:00">13:00</option>
+                        <option value="13:30">13:30</option>
+                        <option value="14:00">14:00</option>
+                        <option value="14:30">14:30</option>
+                        <option value="15:00">15:00</option>
+                        <option value="15:30">15:30</option>
+                        <option value="16:00">16:00</option>
+                        <option value="16:30">16:30</option>
+                        <option value="17:00">17:00</option>
+                        <option value="17:30">17:30</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="animal">Tipo de animal:</label>
+                    <select id="animal" name="animal" required>
+                        <option value="gato">Gato</option>
+                        <option value="perro">Perro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="servicio">Selecciona un servicio:</label>
+                    <select id="servicio" name="servicio" required>
+                        <option value="Corte de pelo">Corte de pelo</option>
+                        <option value="Corte de uñas">Corte de uñas</option>
+                        <option value="Lavado">Lavado</option>
+                        <option value="Corte de pelo, Corte de uñas">Corte de pelo + Corte de uñas</option>
+                        <option value="Corte de pelo, Lavado">Corte de pelo + Lavado</option>
+                        <option value="Corte de pelo, Corte de uñas, Lavado">Corte de pelo + Corte de uñas + Lavado</option>
+                    </select>
+                </div>
+
+                <button type="submit">Reservar</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancelar Reserva</title>
+    <link rel="stylesheet" href="./css/cancelarReserva.css">
+</head>
+<body>
+    <div class="logo">
+        <a href="index.html"><img src="img/HotelLuna.jpg" alt=""></a>
+    </div>
+    <div class="container">
+        <div class="form-content">
+            <h1 id="title">Cancelar Reserva</h1>
+            <form action="./php/cancelar_reserva.php" method="POST">
+                <div class="form-group">
+                    <label for="reservaID">ID de la Reserva:</label>
+                    <input type="text" id="reservaID" name="reservaID" required>
+                </div>
+                <button type="submit">Cancelar Reserva</button>
+            </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Mascota</title>
+  <link rel="stylesheet" href="./css/agregarMascota.css">
+</head>
+<body>
+  
+  <div class="logo">
+    <a href="index.html"><img src="img/HotelLuna.jpg" alt="Logo del Hotel"></a>  
+  </div>
+
+  <div class="container">
+    <div class="form-content">
+      <h1 id="title">Agregar Mascota</h1>
+      <form id="mascotaForm" action="./php/guardar_mascota.php" method="POST">
+        <div class="form-group">
+          <label for="nombre">Nombre de la mascota:</label>
+          <input type="text" id="nombre" name="nombreMascota" required>
+        </div>
+        <div class="form-group">
+          <label for="especie">Especie:</label>
+          <select id="especie" name="especie" required>
+            <option value="gato">Gato</option>
+            <option value="perro">Perro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="edad">Edad:</label>
+          <input type="number" id="edad" name="edadMascota" min="0" required>
+        </div>
+        <button type="submit">Agregar</button>
+      </form>
+
+      <button class="inicio-btn" onclick="location.href='index.html'">Ir al inicio</button>
+    </div>
+  </div>
+
+</body>
+</html>
